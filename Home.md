@@ -1,0 +1,1 @@
+[Описание функционала](https://docs.google.com/document/d/1v3xUeLBDDdLd8-eJNZiV3wSuVpaKwv_dsDytfEqCy4Q/edit?usp=sharing)
